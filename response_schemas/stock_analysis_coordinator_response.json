@@ -1,0 +1,34 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_id": "699da252811b7d800ed5f03d",
+  "description": "Coordinates Tesla stock research and email delivery sub-agents. Receives stock analysis from research agent, formats the final summary, and routes to email agent for delivery.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_summary": [
+      "string"
+    ],
+    "current_price": "string",
+    "price_change": "string",
+    "trading_volume": "string",
+    "trend_direction": "string",
+    "email_status": "string",
+    "recipient_email": "string",
+    "timestamp": "string",
+    "error": "string"
+  },
+  "example_response": {
+    "analysis_summary": [
+      "sample string"
+    ],
+    "current_price": "sample string",
+    "price_change": "sample string",
+    "trading_volume": "sample string",
+    "trend_direction": "sample string",
+    "email_status": "sample string",
+    "recipient_email": "sample string",
+    "timestamp": "sample string",
+    "error": "sample string"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "manager_agent": {
+    "name": "Stock Analysis Coordinator",
+    "agent_id": "699da252811b7d800ed5f03d",
+    "type": "manager",
+    "has_schedule": true,
+    "schedule_id": "699da258399dfadeac390d9c",
+    "cron_expression": "*/10 * * * *",
+    "timezone": "America/New_York",
+    "is_active": false
+  },
+  "sub_agents": {
+    "research_agent": {
+      "name": "Tesla Stock Research Agent",
+      "agent_id": "699da231c9d1ec5e71789851",
+      "type": "sub-agent"
+    },
+    "email_agent": {
+      "name": "Email Delivery Agent",
+      "agent_id": "699da2411581246eff69d2bc",
+      "type": "sub-agent",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_id": "699da252811b7d800ed5f03d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "analysis_summary": ["string"],
+    "current_price": "string",
+    "price_change": "string",
+    "trading_volume": "string",
+    "trend_direction": "string",
+    "email_status": "string",
+    "recipient_email": "string",
+    "timestamp": "string",
+    "error": "string"
+  }
+}

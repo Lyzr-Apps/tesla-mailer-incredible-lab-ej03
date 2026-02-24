@@ -1,0 +1,16 @@
+{
+  "agent_name": "Tesla Stock Research Agent",
+  "agent_id": "699da231c9d1ec5e71789851",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "current_price": "string",
+    "price_change": "string",
+    "trading_volume": "string",
+    "trend_direction": "string",
+    "trend_summary": "string",
+    "analysis_bullets": ["string"],
+    "data_timestamp": "string"
+  }
+}
